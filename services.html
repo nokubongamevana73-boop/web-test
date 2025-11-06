@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IWB PTY LTD | Our Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">IWB PTY LTD</div>
+    <nav class="nav" id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  </header>
+
+  <main class="services">
+    <h1>Our Services</h1>
+    <p>Explore the solutions we provide to tackle the e-waste challenge.</p>
+    <div class="service-list">
+      <div class="service-card">
+        <h3>Corporate e-Waste Recycling</h3>
+        <p>We offer secure, eco-friendly recycling services for companies to ensure responsible disposal of outdated electronics.</p>
+      </div>
+      <div class="service-card">
+        <h3>Secure Data Destruction</h3>
+        <p>Our certified data destruction process guarantees complete removal of sensitive information from electronic devices.</p>
+      </div>
+      <div class="service-card">
+        <h3>Community Drop-off Points</h3>
+        <p>We establish local drop-off centers to make it easy for communities to dispose of unwanted electronic items safely.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>@ 2025 IWB PTY LTD</p>
+    <p><a href="contact.html">Contact Us</a></p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('navbar');
+    menuToggle.onclick = function() {
+      nav.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

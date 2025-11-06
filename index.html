@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IWB PTY LTD | Fighting E-Waste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <div class="logo">IWB PTY LTD</div>
+    <nav class="nav" id="navbar">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  </header>
+
+  <section class="hero">
+    <h1>Fighting E-Waste, Forging a Sustainable Future</h1>
+    <p>Together we can reduce electronic waste and protect the environment for future generations.</p>
+    <a href="#about" class="btn">Learn More</a>
+  </section>
+
+  <section class="content" id="about">
+    <div class="column">
+      <h2>Our Mission</h2>
+      <p>IWB PTY LTD is dedicated to promoting responsible recycling and sustainable solutions for electronic waste. We aim to reduce pollution, conserve resources, and educate communities about the importance of e-waste management.</p>
+    </div>
+    <div class="column">
+      <h2>The Problem of E-Waste</h2>
+      <p>Millions of tons of electronics end up in landfills every year. These devices contain hazardous materials that can harm the environment. Our goal is to create a cleaner future through proper e-waste disposal and recycling programs.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>@ 2025 IWB PTY LTD</p>
+    <p><a href="contact.html">Contact Us</a></p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('navbar');
+    menuToggle.onclick = function() {
+      nav.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

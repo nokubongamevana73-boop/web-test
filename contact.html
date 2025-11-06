@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IWB PTY LTD | Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">IWB PTY LTD</div>
+    <nav class="nav" id="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+  </header>
+
+  <main class="contact">
+    <h1>Contact Us</h1>
+    <p>We want to hear from youplease fill out the form below or reach us using the company details.</p>
+
+    <form class="contact-form" action="#" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Your email address" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <div class="company-info">
+      <h2>Company Information</h2>
+      <p><strong>Address:</strong>5 RightTech Avenue, Butha-Buthe, Lesotho</p>
+      <p><strong>Phone:</strong> +266 50000100</p>
+      <p><strong>Email:</strong> info@iwbpty.co.ls</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>@ 2025 IWB PTY LTD</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('navbar');
+    menuToggle.onclick = function() {
+      nav.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
